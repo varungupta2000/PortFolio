@@ -122,7 +122,7 @@ const technologies = [
 
 const experiences = [
   {
-    title: "Software Engineer",
+    title: "Senior Software Engineer",
     company_name: "Pine Labs",
     icon: pineLabs,
     iconBg: "#fff",
